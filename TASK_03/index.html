@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Temperature Converter</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="converter-card">
+    <h1>Temperature Converter</h1>
+    <p class="subtitle">Convert between Celsius (°C), Fahrenheit (°F), and Kelvin (K)</p>
+
+    <div class="form-group">
+      <label for="tempInput">Temperature Value</label>
+      <input type="text" id="tempInput" value="25" placeholder="e.g. 25, -40, 98.6" autocomplete="off" />
+    </div>
+
+    <div class="form-group">
+      <span class="group-label">Input Unit</span>
+      <div class="radio-group">
+        <input type="radio" name="inputUnit" id="unitC" value="C" checked />
+        <label for="unitC">Celsius (°C)</label>
+
+        <input type="radio" name="inputUnit" id="unitF" value="F" />
+        <label for="unitF">Fahrenheit (°F)</label>
+
+        <input type="radio" name="inputUnit" id="unitK" value="K" />
+        <label for="unitK">Kelvin (K)</label>
+      </div>
+    </div>
+
+    <div class="form-group">
+      <label for="outputMode">Output Unit</label>
+      <select id="outputMode">
+        <option value="ALL">All Units (°C, °F, K)</option>
+        <option value="C">Celsius (°C)</option>
+        <option value="F">Fahrenheit (°F)</option>
+        <option value="K">Kelvin (K)</option>
+      </select>
+    </div>
+
+    <button type="button" id="convertBtn">Convert</button>
+
+    <div class="error-message" id="errorBox" role="alert"></div>
+    <section class="results" id="resultsBox" aria-live="polite"></section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
