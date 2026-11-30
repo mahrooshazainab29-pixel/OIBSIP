@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sky Blue Calculator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="calculator" role="application" aria-label="Calculator">
+    <div class="display">
+      <div class="previous-operand" id="previous-operand" aria-live="polite"></div>
+      <div class="current-operand" id="current-operand" aria-live="polite">0</div>
+    </div>
+
+    <div class="keypad">
+      <button type="button" class="btn btn-clear" data-action="clear" aria-label="Clear">C</button>
+      <button type="button" class="btn btn-delete" data-action="delete" aria-label="Backspace">⌫</button>
+      <button type="button" class="btn btn-operator" data-operator="÷" aria-label="Divide">÷</button>
+      <button type="button" class="btn btn-operator" data-operator="×" aria-label="Multiply">×</button>
+
+      <button type="button" class="btn btn-number" data-number="7">7</button>
+      <button type="button" class="btn btn-number" data-number="8">8</button>
+      <button type="button" class="btn btn-number" data-number="9">9</button>
+      <button type="button" class="btn btn-operator" data-operator="−" aria-label="Subtract">−</button>
+
+      <button type="button" class="btn btn-number" data-number="4">4</button>
+      <button type="button" class="btn btn-number" data-number="5">5</button>
+      <button type="button" class="btn btn-number" data-number="6">6</button>
+      <button type="button" class="btn btn-operator" data-operator="+" aria-label="Add">+</button>
+
+      <button type="button" class="btn btn-number" data-number="1">1</button>
+      <button type="button" class="btn btn-number" data-number="2">2</button>
+      <button type="button" class="btn btn-number" data-number="3">3</button>
+      <button type="button" class="btn btn-equals" data-action="equals" aria-label="Equals">=</button>
+
+      <button type="button" class="btn btn-number btn-zero" data-number="0">0</button>
+      <button type="button" class="btn btn-number" data-number="." aria-label="Decimal point">.</button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
